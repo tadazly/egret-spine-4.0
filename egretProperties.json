@@ -1,0 +1,29 @@
+{
+	"appName": "spine",
+	"native": {
+		"path_ignore": [],
+		"android_path": []
+	},
+	"publish": {
+		"web": 0,
+		"native": 1,
+		"path": "bin-release"
+	},
+	"engineVersion": "5.2.29",
+  "compilerVersion": "5.2.29",
+  "template": {},
+  "target": {
+    "current": "web"
+  },
+	"modules": [
+		{
+			"name": "egret"
+		},
+		{
+			"name": "game"
+		},
+		{
+			"name": "assetsmanager"
+        }
+	]
+}

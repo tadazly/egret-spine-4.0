@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "es5",
+        "outDir": "bin-debug",
+        "experimentalDecorators": true,
+        "declaration":true,
+        "lib": [
+            "es6",
+            "dom",
+            "scripthost"
+        ],
+        "types": []
+    },
+    "include": [
+        "src",
+        "libs",
+        "api"
+    ],
+    "exclude": [
+		"api/typings/app/SpineCore"
+	]
+}

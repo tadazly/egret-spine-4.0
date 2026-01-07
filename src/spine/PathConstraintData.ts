@@ -1,0 +1,55 @@
+namespace spine {
+
+	/** Stores the setup pose for a {@link PathConstraint}.
+	 *
+	 * See [path constraints](http://esotericsoftware.com/spine-path-constraints) in the Spine User Guide. */
+	export class PathConstraintData extends ConstraintData {
+
+		/** The bones that will be modified by this path constraint. */
+		bones = new Array<BoneData>();
+
+		/** The slot whose path attachment will be used to constrained the bones. */
+		target: SlotData = null;
+
+		/** The mode for positioning the first bone on the path. */
+		positionMode: PositionMode = null;
+
+		/** The mode for positioning the bones after the first bone on the path. */
+		spacingMode: SpacingMode = null;
+
+		/** The mode for adjusting the rotation of the bones. */
+		rotateMode: RotateMode = null;
+
+		/** An offset added to the constrained bone rotation. */
+		offsetRotation: number = 0;
+
+		/** The position along the path. */
+		position: number = 0;
+
+		/** The spacing between bones. */
+		spacing: number = 0;
+
+		mixRotate = 0;
+		mixX = 0;
+		mixY = 0;
+
+		constructor(name: string) {
+			super(name, 0, false);
+		}
+	}
+
+	/** Controls how the first bone is positioned along the path.
+	 *
+	 * See [position](http://esotericsoftware.com/spine-path-constraints#Position) in the Spine User Guide. */
+	export enum PositionMode { Fixed, Percent }
+
+	/** Controls how bones after the first bone are positioned along the path.
+	 *
+	 * See [spacing](http://esotericsoftware.com/spine-path-constraints#Spacing) in the Spine User Guide. */
+	export enum SpacingMode { Length, Fixed, Percent, Proportional }
+
+	/** Controls how bones are rotated, translated, and scaled to match the path.
+	 *
+	 * See [rotate mix](http://esotericsoftware.com/spine-path-constraints#Rotate-mix) in the Spine User Guide. */
+	export enum RotateMode { Tangent, Chain, ChainScale }
+}
