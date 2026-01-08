@@ -2,6 +2,12 @@
 
 白鹭用 spine 4.0 库，如需换成其他版本的 spine，使用官方 ts 库，自行替换 src 中的代码。
 
+## 示例项目
+
+示例仓库地址：[https://github.com/tadazly/egret-spine-demo](https://github.com/tadazly/egret-spine-demo)
+
+在线[预览点这里](https://tadazly.github.io/egret-spine-demo/)
+
 ## 项目结构
 
 基于egret项目只保留编译要用的文件，只需关注源码`src`与输出`output`目录即可。
